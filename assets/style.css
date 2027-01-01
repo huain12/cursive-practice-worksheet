@@ -30,3 +30,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0;color:var
 .modal{position:fixed;inset:0;background:rgba(20,10,25,.65);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
 .modal.open{display:flex}.modal-box{background:var(--paper);color:var(--ink);max-width:440px;width:100%;border-radius:14px;padding:24px;text-align:center}
 .note{font-size:.88rem;color:var(--muted)}
+/* download popup ad */
+.gate-ad{margin:12px auto;text-align:center;width:300px;max-width:100%;min-height:268px;overflow:hidden}
+.gate-ad iframe{max-width:100%}
+.modal-card,.modal-box{max-height:92vh;overflow-y:auto}
+@media(max-width:420px){.modal{padding:10px}.modal-card,.modal-box{padding:16px}}
