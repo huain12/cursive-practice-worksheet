@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cursive Handwriting Practice Worksheet Generator — Free Printable | Loop & Line</title><meta name="description" content="Create free printable cursive handwriting practice worksheets with your own name, words or sentences. Dotted trace, solid or outline letters, A4 and US Letter, print or download PDF."><meta name="keywords" content="cursive handwriting practice worksheet generator, printable cursive worksheets, dotted cursive letters, cursive name practice">
+<link rel="canonical" href="https://huain12.github.io/cursive-practice-worksheet/">
+<meta property="og:type" content="website"><meta property="og:title" content="Cursive Handwriting Practice Worksheet Generator — Free Printable | Loop & Line">
+<meta property="og:description" content="Create free printable cursive handwriting practice worksheets with your own name, words or sentences. Dotted trace, solid or outline letters, A4 and US Letter, print or download PDF."><meta property="og:url" content="https://huain12.github.io/cursive-practice-worksheet/">
+<meta property="og:image" content="https://huain12.github.io/cursive-practice-worksheet/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cursive Handwriting Practice Worksheet Generator — Free Printable | Loop & Line">
+<meta name="twitter:description" content="Create free printable cursive handwriting practice worksheets with your own name, words or sentences. Dotted trace, solid or outline letters, A4 and US Letter, print or download PDF."><meta name="twitter:image" content="https://huain12.github.io/cursive-practice-worksheet/og-image.png">
+<meta name="theme-color" content="#7c2d4e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cursive Handwriting Practice Worksheet Generator \u2014 Free Printable | Loop & Line", "description": "Create free printable cursive handwriting practice worksheets with your own name, words or sentences. Dotted trace, solid or outline letters, A4 and US Letter, print or download PDF.", "url": "https://huain12.github.io/cursive-practice-worksheet/", "applicationCategory": "EducationApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script src="assets/theme.js"></script>
+</head><body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="index.html">Loop <span>&amp; Line</span></a>
+<nav><a href="index.html">Generator</a><a href="cursive-alphabet.html">Alphabet</a><a href="name-in-cursive.html">Name in Cursive</a><a href="cursive-sentences.html">Sentences</a><a href="how-to.html">How To</a>
+<button type="button" id="themeBtn" class="secondary">Dark / Light</button></nav>
+</div></header>
+<main class="wrap">
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<section class="hero"><h1>Cursive Handwriting Practice Worksheets</h1><p>Type a name, word or sentence and turn it into a printable cursive worksheet in seconds. Choose dotted trace letters for beginners, light solid letters for confident writers, or outline letters to colour and copy.</p></section>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+
+<section class="tool" aria-label="Cursive worksheet generator">
+<div class="panel">
+<label for="title">Worksheet title</label><input id="title" value="Cursive Handwriting Practice">
+<label for="text">Your text (one line per row)</label>
+<textarea id="text" rows="4">Emma
+Practice makes perfect</textarea>
+<div class="row" style="margin-top:10px">
+<button type="button" class="secondary" data-preset="Emma
+Liam
+Sophia">Names</button>
+<button type="button" class="secondary" data-preset="Aa Bb Cc Dd Ee Ff Gg
+Hh Ii Jj Kk Ll Mm">Alphabet</button>
+<button type="button" class="secondary" data-preset="The quick brown fox jumps over the lazy dog.">Sentence</button>
+</div>
+<label for="style">Letter style</label>
+<select id="style"><option value="dotted">Dotted trace</option><option value="solid">Solid light grey</option><option value="outline">Outline</option></select>
+<label for="font">Cursive font</label>
+<select id="font"><option value="Caveat">Caveat (clear school cursive)</option><option value="Dancing Script">Dancing Script (rounded)</option><option value="Great Vibes">Great Vibes (fancy)</option></select>
+<p class="note">Fonts load from Google Fonts. If a font cannot load, your browser falls back to its built-in cursive font and the worksheet still prints.
+<label for="size">Letter size: <span id="sizeVal">64</span></label>
+<input id="size" type="range" min="36" max="110" value="64">
+<div class="row"><div><label for="repeat">Repeat each line</label>
+<select id="repeat"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option></select></div>
+<div><label for="paper">Paper</label>
+<select id="paper"><option value="letter">US Letter</option><option value="a4">A4</option></select></div></div>
+<label class="check"><input type="checkbox" id="alpha"> Add cursive alphabet A–Z / a–z</label>
+<label class="check"><input type="checkbox" id="nums"> Add numbers 1–10</label>
+<label class="check"><input type="checkbox" id="ruled" checked> Ruled guide lines</label>
+<div class="row" style="margin-top:16px">
+<button type="button" id="printBtn">Print</button>
+<button type="button" id="pdfBtn">Download PDF</button>
+<button type="button" id="pngBtn" class="secondary">PNG</button>
+</div>
+<p class="note">Downloads are free. One ad opens first, then the download button activates.
+</div>
+<div><canvas id="sheet" width="1275" height="1650" aria-label="Worksheet preview"></canvas></div>
+</section>
+<div class="modal" id="gate" role="dialog" aria-modal="true" aria-label="Download">
+<div class="modal-box"><h2>Your worksheet is ready</h2>
+<p>Step 1: open the ad. Step 2: come back and download.
+<p><button type="button" id="gateAd">Step 1 — Open Ad &amp; Continue</button>
+<p><button type="button" id="gateDownload" disabled>Step 2 — Download Now</button>
+<p><button type="button" id="gateClose" class="secondary">Close</button>
+</div></div>
+
+<h2>Why cursive practice works</h2>
+<p>Joined-up writing builds letter memory through movement. Tracing the same loop, join and exit stroke again and again helps children and adult learners write faster without lifting the pen after every letter. Short daily sessions of five to ten minutes beat one long weekly session.
+<div class="grid">
+<div class="card"><h3>For parents</h3><p>Make a name worksheet for your child tonight, print it on US Letter or A4, and practise before school. No sign-up, no payment.</div>
+<div class="card"><h3>For teachers</h3><p>Paste a whole class list, one name per line, and generate personalised handwriting sheets for every student in one page.</div>
+<div class="card"><h3>For adult learners</h3><p>Rebuild a signature style or neat journal handwriting with sentence copywork in three cursive fonts.</div>
+</div>
+<h2>Frequently asked questions</h2>
+<h3>Is the worksheet generator free?</h3><p>Yes. Printing is free and PDF/PNG downloads are free after one ad opens.
+<h3>Which paper size should I choose?</h3><p>US Letter for the USA and Canada; A4 for Australia, the UK and most other countries.
+<h3>Does my text leave my browser?</h3><p>No. The worksheet is drawn on your own device; names you type are not uploaded.
+
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<div class="grid">
+<div class="card"><h3><a href="cursive-alphabet.html">Cursive Alphabet</a></h3><p>A to Z uppercase and lowercase practice.</p></div>
+<div class="card"><h3><a href="name-in-cursive.html">Name in Cursive</a></h3><p>Personalised name tracing sheets.</p></div>
+<div class="card"><h3><a href="cursive-sentences.html">Sentence Copywork</a></h3><p>Flowing sentence practice pages.</p></div>
+</div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+</main>
+<footer><div class="wrap">
+<p>Loop &amp; Line — free printable cursive handwriting practice worksheets.</p>
+<p><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="how-to.html">How To</a></p>
+</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/ads.js"></script>
+</body></html>
